@@ -1,0 +1,7 @@
+# examples
+*.log
+temp/
+node_modules/
+.env
+config.json
+
